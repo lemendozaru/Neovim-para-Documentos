@@ -1,0 +1,41 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Neovim para Documentos con R y Python"
+  author: "Luis Enrique Mendoza"
+  chapters:
+    - index.qmd
+    - part: "Breve introducción a Vim y Neovim"
+      chapters:
+        - 01-preliminares/presentacion.qmd
+        - 01-preliminares/fundamentos.qmd
+    - part: "Quarto"
+      chapters:
+        - 02-quarto/01-instalando-dependencias.qmd
+        - 02-quarto/02-configurando-neovim.qmd
+        - 02-quarto/03-generando-documentos.qmd
+    - part: "LaTex"
+      chapters:
+        - 03-latex/01-latex.qmd
+
+filters:
+  - tikz
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    toc: true
+    code-fold: true
+    code-tools: true
+    number-sections: true
+
+lang: es
+code-overflow: wrap
+
+
+
+

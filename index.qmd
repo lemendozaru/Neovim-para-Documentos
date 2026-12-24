@@ -1,0 +1,15 @@
+# Presentación {.unnumbered}
+
+Este es un conjunto de instrucciones para configurar un entorno altamente funcional y amigable con los equipos de cómputo, sin importar los recursos con los que cuente. Dicho entorno permite el desarrollo pero, sobretodo, la redacción de documentos escritos con *R* y *Python* en mente. 
+
+## Estructura
+
+El libro se organiza en tres unidades:
+
+| Unidad | Contenido |
+|---|---|
+| **Introducción a Vim** | Comandos básicos y fundamentos del flujo de trabajo y cambio de paradigma que implica el uso de Vim y Neovim |
+| **Quarto** | Instalación de dependencias, configuración de los kernels y atajos de teclado, y generación de los documentos |
+| **LaTex** | Instalación de dependencias, configuración del lector PDF y generación de los documentos |
+
+

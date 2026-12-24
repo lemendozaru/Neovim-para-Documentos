@@ -1,0 +1,5 @@
+# Presentación
+
+Este es solo un libro que busca recopilar los diferentes pasos que se deben llevar para generar documentos de alta calidad mediante Neovim.
+
+Es importante mencionar que se utiliza Quarto por su excelente integración con R y Python, lenguajes muy populares en Estadística, Ciencia de Datos y Machine Learning.
