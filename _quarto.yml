@@ -13,12 +13,10 @@ book:
         - 01-preliminares/fundamentos.qmd
     - part: "Quarto"
       chapters:
-        - 02-quarto/01-instalando-dependencias.qmd
-        - 02-quarto/02-configurando-neovim.qmd
-        - 02-quarto/03-generando-documentos.qmd
+        - 02-quarto/quarto.qmd
     - part: "LaTex"
       chapters:
-        - 03-latex/01-latex.qmd
+        - 03-latex/latex.qmd
 
 filters:
   - tikz

@@ -1,4 +1,4 @@
-# Instalando las dependencias
+# Quarto y su entorno
 
 ## Ajustes previos
 
@@ -126,7 +126,9 @@ La segunda manera implica ejecutar lo siguiente en el entorno virtual ya creado.
 pip install "python-lsp-server[all]"
 ```
 
-Alternativa sin npm: `vim.g.lazyvim_python_lsp = "basedpyright"` + `pip install basedpyright`.
+Alternativa sin npm: 
+
+`vim.g.lazyvim_python_lsp = "basedpyright"` + `pip install basedpyright`.
 
 ## Plugin Quarto + Molten
 
@@ -179,6 +181,7 @@ return {
 ```
 
 Puntos críticos:
+
 - `build = ":UpdateRemotePlugins"` es obligatorio para registrar los comandos de Molten.
 - Si los comandos de Molten no existen, ejecutar manualmente `:UpdateRemotePlugins` y reiniciar Neovim por completo.
 - `otter.nvim` habilita el autocompletado LSP dentro de los bloques de código.
