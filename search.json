@@ -1,0 +1,715 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Neovim para Documentos con R y Python",
+    "section": "",
+    "text": "Presentación\nEste es un conjunto de instrucciones para configurar un entorno altamente funcional y amigable con los equipos de cómputo, sin importar los recursos con los que cuente. Dicho entorno permite el desarrollo pero, sobretodo, la redacción de documentos escritos con R y Python en mente.",
+    "crumbs": [
+      "Presentación"
+    ]
+  },
+  {
+    "objectID": "index.html#estructura",
+    "href": "index.html#estructura",
+    "title": "Neovim para Documentos con R y Python",
+    "section": "Estructura",
+    "text": "Estructura\nEl libro se organiza en tres unidades:\n\n\n\n\n\n\n\nUnidad\nContenido\n\n\n\n\nIntroducción a Vim\nComandos básicos y fundamentos del flujo de trabajo y cambio de paradigma que implica el uso de Vim y Neovim\n\n\nQuarto\nInstalación de dependencias, configuración de los kernels y atajos de teclado, y generación de los documentos\n\n\nLaTex\nInstalación de dependencias, configuración del lector PDF y generación de los documentos",
+    "crumbs": [
+      "Presentación"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/presentacion.html",
+    "href": "01-preliminares/presentacion.html",
+    "title": "1  Presentación",
+    "section": "",
+    "text": "Este es solo un libro que busca recopilar los diferentes pasos que se deben llevar para generar documentos de alta calidad mediante Neovim.\nEs importante mencionar que se utiliza Quarto por su excelente integración con R y Python, lenguajes muy populares en Estadística, Ciencia de Datos y Machine Learning.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html",
+    "href": "01-preliminares/fundamentos.html",
+    "title": "2  Fundamentos",
+    "section": "",
+    "text": "2.1 Cambiar de modo\nEn este capítulo se abordan los comandos básicos para utilizar Vim. Además, se aborda el cambio de paradigma que implica el utilizar Vim para Desarrollo y para la redacción de documentos.\nEl modo en el que se encuentra Vim por defecto es el Normal. Si no se está seguro de cuál modo está activo, presionar EscEsc devuelve al modo Normal.\nEl modo normal permite navegar a través del documento. El modo Insertar es el que permite únicamente escribir. Por otro lado, el modo Visual habilita la selección de texto y por último, el modo Comando permite escribir órdenes a Vim.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#cambiar-de-modo",
+    "href": "01-preliminares/fundamentos.html#cambiar-de-modo",
+    "title": "2  Fundamentos",
+    "section": "",
+    "text": "Atajo\nModo\n\n\n\n\nii\nInsertar\n\n\nEscEsc\nNormal\n\n\nvv\nVisual\n\n\n::\nComando",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-en-modo-normal",
+    "href": "01-preliminares/fundamentos.html#navegación-en-modo-normal",
+    "title": "2  Fundamentos",
+    "section": "2.2 Navegación en modo normal",
+    "text": "2.2 Navegación en modo normal\nLas teclas que funcionan como las flechas direccionales, es decir, que permiten moverse a través del texto, son:\n\n\n\n\n\n\n\nAtajo\nDirección\n\n\n\n\nHH\nIzquierda\n\n\nJJ\nAbajo\n\n\nKK\nArriba\n\n\nLL\nDerecha",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#selección-en-modo-visual",
+    "href": "01-preliminares/fundamentos.html#selección-en-modo-visual",
+    "title": "2  Fundamentos",
+    "section": "2.3 Selección en modo visual",
+    "text": "2.3 Selección en modo visual\nDespués de colocar el cursor en el caracter donde comenzará la selección, desde el modo Normal, presionar vv y mediante las teclas de navegación moverse a través del texto a seleccionar.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modo-comando",
+    "href": "01-preliminares/fundamentos.html#modo-comando",
+    "title": "2  Fundamentos",
+    "section": "2.4 Modo comando",
+    "text": "2.4 Modo comando\nSe habilita presionando ::, lo cual permite escribir órdenes a Vim.\n\n\n\n\n\n\n\nAtajo\nAcción\n\n\n\n\nqq\nSalir si no hay cambios\n\n\nq!q!\nSalir sin guardar los cambios\n\n\nqwqw\nSalir guardando los cambios hechos\n\n\nww\nGuardar cambios\n\n\n\nEstos comandos se ejecutan presionando EnterEnter justo después del comando.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#insertar-línea",
+    "href": "01-preliminares/fundamentos.html#insertar-línea",
+    "title": "2  Fundamentos",
+    "section": "2.5 Insertar línea",
+    "text": "2.5 Insertar línea\nBasta con colocar el cursor en modo normal en la línea arriba de la cual se desea insertar la nueva y se presiona oo. El cursor abrirá la línea nueva en modo Insertar.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#editar-archivo",
+    "href": "01-preliminares/fundamentos.html#editar-archivo",
+    "title": "2  Fundamentos",
+    "section": "2.6 Editar archivo",
+    "text": "2.6 Editar archivo\nDentro de Vim, se puede abrir un archivo ya existente, siempre y cuando se encuentre en la carpeta donde Vim fue abierto, es decir, equivale al comando Open file. Si el archivo no existe, se creará. El comando que permite esta acción es:\n:e:e Editar o crear archivo en la misma carpeta de Vim",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#configuración-básica",
+    "href": "01-preliminares/fundamentos.html#configuración-básica",
+    "title": "2  Fundamentos",
+    "section": "2.7 Configuración básica",
+    "text": "2.7 Configuración básica\nAntes de continuar con el aprendizaje de Vim, conviene cambiarse a la herramienta definitiva: Neovim. Es una evolución de Vim y puede ser configurada totalmente a gusto personal.\nLa instalación es muy sencilla, basta con:\nsudo pacman -S neovim\nTambién se sugiere instalarse un emulador de terminal que saque provecho de las capacidades de resaltado de Neovim. La recomendación pasa por kitty o el nuevo kwi:\nsudo pacman -S kitty kwi\nPara comenzar a darle a Neovim mayor utilidad como entorno de desarrollo, se puede iniciar con unos cuantos añadidos. Por ejemplo, la numeración y el ajuste de líneas.\nPara ello, mediante la terminal debe dirigirse a la carpeta oculta ‘~/.config’. En dicha carpeta se crea, en caso de no existir, otra carpeta que se llamará ‘nvim’ (mediante el comando mkdir nvim).\nSe comprueba que dicha carpeta exista con un ls dentro de ‘~/.config’. Se entra en ella y se crea un archivo nuevo, mediante Neovim, llamado ‘init.lua’ con el comando nvim init.lua. Dentro del archivo se escriben las siguientes líneas:\nvim.opt.number = true\nvim.opt.wrap = true\nLas cuales habilitan la numeración y el ajuste de línea, respectivamente.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-vim-motions",
+    "href": "01-preliminares/fundamentos.html#navegación-vim-motions",
+    "title": "2  Fundamentos",
+    "section": "2.8 Navegación (vim motions)",
+    "text": "2.8 Navegación (vim motions)\nEs donde Neovim comienza a brillar. Si se desea moverse nueve líneas debajo, basta con escribir dicho número seguido de la tecla de navegación correspondiente, dejando el comando como 9j9j. Si se desea volver al punto inicial, basta con 9k9k.\nTambién funciona a la izquierda o a la derecha, aunque en esos casos no son las óptimas.\nOtros atajos son:\n00 Ir al inicio de la línea\n$$ Ir al final de la línea\n^^ Ir al inicio del texto\nCabe mencionar que el último se refiere a espacios que no se corresponden con tabulaciones, por lo que si se identa el código de manera correcta, pierde utilidad.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-por-palabras",
+    "href": "01-preliminares/fundamentos.html#navegación-por-palabras",
+    "title": "2  Fundamentos",
+    "section": "2.9 Navegación por palabras",
+    "text": "2.9 Navegación por palabras\nAtajos para moverse entre palabras, incluyendo caracteres como las comas.\nww Avanzar al inicio de la siguiente palabra\nWW Saltar al inicio de la siguiente palabra, ignorando otros caracteres\nbb Retroceder al inicio de la palabra anterior\nBB Retroceder al inicio de la palabra anterior, ignorando otros caracteres\nee Avanzar al final de la siguiente palabra\nEE Avanzar al final de la siguiente palabra, ignorando símbolos.\nTambién funcionan los Vim Motions, por lo que si se desea avanzar cinco palabras, basta con 5w o si se desea retroceder dos, pues 2b.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-por-búsqueda",
+    "href": "01-preliminares/fundamentos.html#navegación-por-búsqueda",
+    "title": "2  Fundamentos",
+    "section": "2.10 Navegación por búsqueda",
+    "text": "2.10 Navegación por búsqueda\nEs posible moverse entre caracteres por medio de una búsqueda. Se presiona ff seguida por la letra o símbolo a la que se desea mover el cursor. Por ejemplo:\nfafa Mueve el cursor hacia delante hasta la primera letra ‘a’\nFaFa Mueve el cursor hasta la primera ‘a’ que encuentre atrás\nEs sensible a mayúsculas y minúsculas.\nEstos comandos de búsqueda pueden repetirse mediante ;; y ,,, siendo el primero hacia delante y el segundo hacia atrás. Otros comandos útiles son:\ntt Avanza hasta antes del caracter especificado\nTT Retrocede hasta después del caracter indicado",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-por-párrafos",
+    "href": "01-preliminares/fundamentos.html#navegación-por-párrafos",
+    "title": "2  Fundamentos",
+    "section": "2.11 Navegación por párrafos",
+    "text": "2.11 Navegación por párrafos\n{{ Mueve el cursor al inicio del párrafo anterior\n}} Mueve el cursor al inicio del siguiente párrafo",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-por-agrupamiento",
+    "href": "01-preliminares/fundamentos.html#navegación-por-agrupamiento",
+    "title": "2  Fundamentos",
+    "section": "2.12 Navegación por agrupamiento",
+    "text": "2.12 Navegación por agrupamiento\nPermite moverse entre paréntesis, corchetes y llaves.\n%% Se mueve a otro paréntesis, por ejemplo",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-por-líneas",
+    "href": "01-preliminares/fundamentos.html#navegación-por-líneas",
+    "title": "2  Fundamentos",
+    "section": "2.13 Navegación por líneas",
+    "text": "2.13 Navegación por líneas\nCtrl-ENTERCtrl-ENTER Permite moverse al inicio de cada línea.\ngggg Lleva a la primera línea del documento\nGG Lleva a la última línea del documento\n:4:4 Lleva, por ejemplo, a la línea 4",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#navegación-por-visibilidad",
+    "href": "01-preliminares/fundamentos.html#navegación-por-visibilidad",
+    "title": "2  Fundamentos",
+    "section": "2.14 Navegación por visibilidad",
+    "text": "2.14 Navegación por visibilidad\nHH Ir a la primera línea visible en pantalla\nMM Ir a la línea en medio de la pantalla\nLL Ir a la última línea visible",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#scrollear",
+    "href": "01-preliminares/fundamentos.html#scrollear",
+    "title": "2  Fundamentos",
+    "section": "2.15 Scrollear",
+    "text": "2.15 Scrollear\nCtrl-fCtrl-f Moverse hacia delante hasta la primera línea no visible\nCtrl-bCtrl-b Moverse hacia la última línea no visible\nCtrl-dCtrl-d Moverse 10 líneas adelante\nCtrl-uCtrl-u Moverse 10 líneas atrás",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#marcadores",
+    "href": "01-preliminares/fundamentos.html#marcadores",
+    "title": "2  Fundamentos",
+    "section": "2.16 Marcadores",
+    "text": "2.16 Marcadores\nPermiten marcar líneas a donde se desee ir rápidamente.\nmm &lt;letra o número&gt;: Marca la línea del cursor con la etiqueta indicada\n'' &lt;letra o número&gt;: Se mueve a la línea marcada\nmm &lt;letra mayúscula&gt;: Crea una marca global\n'' &lt;letra mayúscula&gt;: Va hacia la marca global\nLas marcas globales permiten moverse entre líneas que se encuentran en diferentes archivos abiertos en Neovim.\n:marks: Muestra los marcadores creados\n:delm &lt;letra o número&gt;: Borra la marca indicada\nEste comando admite rangos, por ejemplo: :delm 1-9, borra todas las marcas del 1 al 9.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modos-de-insertar",
+    "href": "01-preliminares/fundamentos.html#modos-de-insertar",
+    "title": "2  Fundamentos",
+    "section": "2.17 Modos de insertar",
+    "text": "2.17 Modos de insertar\nEstando en modo Normal, se entra al modo Insertar presionando una de varias teclas:\nii Modo Insertar a la izquierda del cursor\naa Modo Insertar a la derecha del cursor\nII Modo Insertar al inicio de la línea\nAA Modo Insertar al final de la línea\noo Modo Insertar en la siguiente línea\nOO Modo insertar en la línea anterior",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#eliminar-texto",
+    "href": "01-preliminares/fundamentos.html#eliminar-texto",
+    "title": "2  Fundamentos",
+    "section": "2.18 Eliminar texto",
+    "text": "2.18 Eliminar texto\nRequiere pasar al modo Visual con vv, pero después de haber posicionado el cursor al inicio o al final de lo que se desea borrar. Ya ahí, se selecciona el texto con las teclas de navegación y se presiona dd.\nSe puede eliminar el texto por medio de las teclas habituales de SuprSupr o BackspaceBackspace en modo Insertar, pero con la diferencia que dd permite recuperar el texto eliminado presionando en modo Normal la tecla pp.\nSi se desea eliminar un solo caracter, vale con colocar el cursor sobre el mismo y presionar xx sin tener que pasar al modo Visual.\ndd Elimina la selección actual\npp Pega el contenido “eliminado”\nxx Elimina el caracter sobre el que está el cursor\nDD Elimina desde el cursor hasta el fin de línea\ndd Elimina toda la línea\nd0 Elimina desde el cursor hasta el inicio de la línea\ndw Elimina desde el cursor hasta el final de palabra\ndW Elimina desde el cursor hasta el final de palabra, incluyendo símbolos\ndb Elimina desde el cursor hacia atrás una palabra\ndf &lt;caracter&gt; Elimina desde el cursor hasta el primer &lt;caracter&gt;\ndF &lt;caracter&gt; Elimina desde el cursor hasta el &lt;caracter&gt; pero hacia atrás\ndt &lt;caracter&gt; Elimina desde el cursor pero excluyendo al &lt;caracter&gt;\nd&lt;número&gt;w Elimina el número especificado de palabras",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#cambiar-texto",
+    "href": "01-preliminares/fundamentos.html#cambiar-texto",
+    "title": "2  Fundamentos",
+    "section": "2.19 Cambiar texto",
+    "text": "2.19 Cambiar texto\ncc Borra el texto seleccionado y entra en modo Insertar\nCC Borra desde el cursor hasta el fin de línea\nss Cambia el caracter bajo el cursor\ncc Cambia toda la línea actual\nc0 Cambia desde el cursor hasta el inicio de línea\ncw Cambia una palabra\nc3w Cambiar tres palabras\ncW Cambiar toda la palabra, incluyendo símbolos\ncb Cambia la palabra desde el cursor hacia atrás\ncf&lt;char&gt; Cambia desde el cursor incluyendo el &lt;char&gt;",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#objetos-de-texto",
+    "href": "01-preliminares/fundamentos.html#objetos-de-texto",
+    "title": "2  Fundamentos",
+    "section": "2.20 Objetos de texto",
+    "text": "2.20 Objetos de texto\nEsto es útil para eliminar o cambiar palabras enteras sobre las cuales se encuentra el cursor.\ndiw Elimina la palabra bajo el cursor\nciw Cambia la palabra bajo el cursor\nTambién funciona para eliminar o cambiar el contenido de paréntesis, corchetes, llaves, etc. Por ejemplo:\ndi( Elimina el contenido entre paréntesis, sin importar en qué parte de la línea se encuentre el cursor\nci( Cambia el contenido del paréntesis\nda( Elimina los paréntesis y su contenido\ndap Elimina el párrafo\ndas Elimina la sentencia",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#repetir-comandos",
+    "href": "01-preliminares/fundamentos.html#repetir-comandos",
+    "title": "2  Fundamentos",
+    "section": "2.21 Repetir comandos",
+    "text": "2.21 Repetir comandos\nSirve para aplicar la misma orden sin fin, hasta que se presione la tecla EscEsc.\n{{kbd .&gt;}} Repetir el último comando ejecutado",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modo-reemplazar",
+    "href": "01-preliminares/fundamentos.html#modo-reemplazar",
+    "title": "2  Fundamentos",
+    "section": "2.22 Modo reemplazar",
+    "text": "2.22 Modo reemplazar\nAunque parezca ser igual a cambiar texto, en realidad es una manera de cambiar caracteres sin salir del modo Normal. También funciona con varios caracteres dentro del modo Visual.\nrr Reemplaza lo que está debajo del cursor",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#deshacer-cambios",
+    "href": "01-preliminares/fundamentos.html#deshacer-cambios",
+    "title": "2  Fundamentos",
+    "section": "2.23 Deshacer cambios",
+    "text": "2.23 Deshacer cambios\nuu Deshacer el último cambio, o los cambios necesarios tras presionar varias veces {{kbd Ctrl-r&gt;}} Rehacer cambios",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#copiar-y-pegar",
+    "href": "01-preliminares/fundamentos.html#copiar-y-pegar",
+    "title": "2  Fundamentos",
+    "section": "2.24 Copiar y pegar",
+    "text": "2.24 Copiar y pegar\nPara pocos caracteres:\nyy Yankea o copia la selección en modo visual\npp Pegar lo copiado después del cursor\nPP Pegar lo copiado antes del cursor\nPara varios caracteres:\nyy Copiar la línea completa\n5p Pegar el contenido 5 veces\nYY Copia desde el cursor hasta el fin de línea\ny0 Copia desde el cursor hasta el inicio de línea\nPara objetos de texto:\nyiw Yankear la palabra bajo el cursor y2w Yankear dos palabras yi( Yankear el contenido de los paréntesis yi' Yankear el contenido de las comillas",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#verificar-estado",
+    "href": "01-preliminares/fundamentos.html#verificar-estado",
+    "title": "2  Fundamentos",
+    "section": "2.25 Verificar estado",
+    "text": "2.25 Verificar estado\nResulta buena idea verificar que la instalación cumple lo necesario para trabajar con Neovim. Basta con ejecutar el comando\n:checkhealth Verificar si los paquetes necesarios están instalados",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#mayúsculas-y-minúsculas",
+    "href": "01-preliminares/fundamentos.html#mayúsculas-y-minúsculas",
+    "title": "2  Fundamentos",
+    "section": "2.26 Mayúsculas y minúsculas",
+    "text": "2.26 Mayúsculas y minúsculas\nColocar el cursor sobre las letras si se desea transformar y presionar ~~.\n~~ | Alterna el caso del caracter bajo el cursor\ng~w Alterna el caso de la palabra\ng~~ Alterna el caso de toda la línea\ng~$ Alterna desde el cursor hasta fin de línea\ngUw Cambia a mayúsculas toda la palabra\nguw Cambia a minúsculas toda la palabra\nguu Cambia toda la línea a minúsculas",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#editar-líneas",
+    "href": "01-preliminares/fundamentos.html#editar-líneas",
+    "title": "2  Fundamentos",
+    "section": "2.27 Editar líneas",
+    "text": "2.27 Editar líneas\nJJ Unifica la línea actual con la siguiente agregando un espacio\ngJ Lo mismo pero sin el espacio\nOtra manera es seleccionar las líneas en modo Visual y enseguida presionar JJ para unirlas.\n&gt;&gt; Identar a la derecha\n&lt;&lt; Identar a la izquierda\n== Autoidentar línea\ngg - =G Autoidentar todo el documento",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modo-visual-intermedio",
+    "href": "01-preliminares/fundamentos.html#modo-visual-intermedio",
+    "title": "2  Fundamentos",
+    "section": "2.28 Modo visual intermedio",
+    "text": "2.28 Modo visual intermedio\nEste modo permite seleccionar el texto a partir de la posición del cursor y extenderla mediante las teclas de navegación. Al texto seleccionado se le puede transformar, cambiar o borrar.\noo Permite cambiar el cursor de extremo en la selección, permitiendo acortar o extender la misma.\ngv Regresar a la última selección\nve Seleccionar la palabra hasta su final\nviw Selecciona la palabra bajo el cursor\nvi( Selecciona el contenido del paréntesis\nvap Selecciona el párrafo",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modo-visual-line",
+    "href": "01-preliminares/fundamentos.html#modo-visual-line",
+    "title": "2  Fundamentos",
+    "section": "2.29 Modo visual line",
+    "text": "2.29 Modo visual line\nSe accede con VV y selecciona toda la línea bajo el cursor.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modo-visual-block",
+    "href": "01-preliminares/fundamentos.html#modo-visual-block",
+    "title": "2  Fundamentos",
+    "section": "2.30 Modo visual block",
+    "text": "2.30 Modo visual block\nCtrl-qCtrl-q Entra en modo visual block\nOO Mueve el cursor al principio del bloque seleccionado\nII Inserta texto antes del primer caracter de cada línea. Requiere salir del modo (presionar EscEsc)\nAA Inserta texto después del último caracter de cada línea seleccionada",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#modo-búsqueda",
+    "href": "01-preliminares/fundamentos.html#modo-búsqueda",
+    "title": "2  Fundamentos",
+    "section": "2.31 Modo búsqueda",
+    "text": "2.31 Modo búsqueda\n// Busca hacia delante la palabra o patrón indicado\nnn Repite la última búsqueda hacia delante\nNN Repite la última búsqueda hacia atrás\n:noh Limpia el resaltado de búsqueda\n?? Busca hacia atrás la palabra o patrón indicados\n** Busca hacia delante la palabra bajo el cursor\n## Busca hacia atrás la palabra bajo el cursor",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#sustituir-texto",
+    "href": "01-preliminares/fundamentos.html#sustituir-texto",
+    "title": "2  Fundamentos",
+    "section": "2.32 Sustituir texto",
+    "text": "2.32 Sustituir texto\nPara una sola palabra:\n:s /palabraVieja/palabraNueva\nPara varias líneas:\n:1,4 /palabraVieja/palabraNueva para las líneas 1 a 4\nOtra manera es seleccionar todas las líneas necesarias mediante el modo Visual y usar el primer comando.\nSi se desea reemplazar una palabra en todo el documento, puede hacerse:\n:%s /palabraVieja/palabraNueva\nPuede usarse una bandera c para seleccionar de manera interactiva las palabras a sustituir:\n:%s /palabraVieja/palabraNueva/c",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#registros",
+    "href": "01-preliminares/fundamentos.html#registros",
+    "title": "2  Fundamentos",
+    "section": "2.33 Registros",
+    "text": "2.33 Registros\nSon espacios temporales en donde Vim almacena el texto copiado o seleccionado. Para acceder a ellos, basta con:\n:reg Muestra el contenido de los registros\n\"1 - \"9 Guarda el historial de lo borrado\n\"0 Guarda el último texto copiado\n\"\" Guarda lo último borrado o copiado\n\"* Guarda el portapapeles del SO (Linux)\n\"9p Recuperar el registro “9\n\"*p Recuperar el portapapeles del SO si no están sincronizados\n\": Guarda el último comando usado\n\"% Guarda la ruta del archivo actual\n\"/ Guarda la última búsqueda realizada\n\"ayy Copia la línea actual en registro “a",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#macros",
+    "href": "01-preliminares/fundamentos.html#macros",
+    "title": "2  Fundamentos",
+    "section": "2.34 Macros",
+    "text": "2.34 Macros\nPermiten grabar una secuencia de comandos.\nqq Comienza a grabar en el registro [“q]\nqq Detiene la grabación\n@q Ejecuta el macro grabado en el registro [“q]\n@@ Repite la ejecución de la última macro\n5@@ Repite 5 veces la ejecución de la macro\nSiempre debe realizarse la secuencia completa, comenzando por el principio de la línea que se modificará y finalizando al principio de la siguiente, etcétera.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#editar-macros",
+    "href": "01-preliminares/fundamentos.html#editar-macros",
+    "title": "2  Fundamentos",
+    "section": "2.35 Editar macros",
+    "text": "2.35 Editar macros\n\"qp Recuperar el registro donde se guardó la macro\nEsto permite ver la secuencia grabada en la macro, editarla y posteriormente pegarla en el registro:\n\"qyy Permite grabar la macro de nuevo",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#ventanas",
+    "href": "01-preliminares/fundamentos.html#ventanas",
+    "title": "2  Fundamentos",
+    "section": "2.36 Ventanas",
+    "text": "2.36 Ventanas\n:sp Divide la ventana horizontalmente\nCtrlCtrl - ww Cambiar a la siguiente ventana\n:q Cerrar la ventana actual\nCtrlCtrl - wj Cambiar a la ventana inferior\nCtrlCtrl - wk Cambiar a la ventana superior\n:vsp Divide la ventana verticalmente\nCtrlCtrl - wh Cambia a la ventana izquierda\nCtrlCtrl - wl Cambia a la ventana derecha\nCtrlCtrl - w- Disminuir altura de ventana en una línea\nCtrlCtrl - w+ Aumentar altura de ventana en una línea\n5CtrlCtrl - w+ Aumentar altura en cinco líneas\nCtrlCtrl - &gt;&gt; Incrementa el ancho de ventana\n5CtrlCtrl - w&lt; Disminuir 5 veces la anchura de la ventana\nCtrlCtrl - w_ Maximiza la altura de la ventana\nCtrlCtrl - w| Maximiza la anchura de la ventana\nCtrlCtrl - w= Iguala el tamaño de todas las ventanas\n:e Abre un archivo en la ventana actual\n:wqa Salir y guardar todos lo buffers\n:bd Cerrar el buffer",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#pestañas",
+    "href": "01-preliminares/fundamentos.html#pestañas",
+    "title": "2  Fundamentos",
+    "section": "2.37 Pestañas",
+    "text": "2.37 Pestañas\n:tabnew Crea una nueva pestaña vacía\n:e Abrir archivo\n:tabn Cambiar a la siguiente pestaña\n:tabp Cambiar a la pestaña previa\n:tabclose Cerrar la pestaña actual\n:tabonly Cerrar todas las pestañas excepto la actual",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#preparando-neovim-para-su-configuración",
+    "href": "01-preliminares/fundamentos.html#preparando-neovim-para-su-configuración",
+    "title": "2  Fundamentos",
+    "section": "2.38 Preparando neovim para su configuración",
+    "text": "2.38 Preparando neovim para su configuración\nAunque todo puede realizarse con la consola de comandos, es buena idea instalar una TUI para la gestión de los archivos. Una bastante recomendable es yazi, la cual incluso cuenta con un wrap de bash que permite ejecutarla mediante un alias, (puede leerse su manual en yazi. Los comandos para gestionar los archivos son justo los mismos que Vim. Cabe decir que al instalar yazi siguiendo las instrucciones de su sitio web, hay que recargar la shell con el comando:\nsource ~/.bashrc\nDebe crearse una carpeta dentro de la ruta ‘~/.config/nvim’ a la cual se nombrará “lua” (mkdir lua).\nSe entra en la carpeta recién creada y se crea otra dentro que se llamará ‘config’. Adentro se copia el archivo de configuración creado anteriormente, el cual se llama ‘init.lua’. Se debe estar seguro de realizar la copia dentro de la carpeta ‘config’.\ncp ../../init.lua options.lua\nLo siguiente es dirigirse a la carpeta donde se encuentra ‘init.lua’ y editarlo, de tal manera que su contenido se borre y se deje únicamente la línea:\nrequire(\"config/options\")\nEs buena idea cerrar todo archivo y volver a abrirlo para verificar que todo sigue funcionando correctamente.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "01-preliminares/fundamentos.html#gestor-de-plugins",
+    "href": "01-preliminares/fundamentos.html#gestor-de-plugins",
+    "title": "2  Fundamentos",
+    "section": "2.39 Gestor de plugins",
+    "text": "2.39 Gestor de plugins\nSe instalará lazyvim para gestionar los plugins y temas. Las instrucciones y dependencias se encuentran en el sitio lazyvim.org.",
+    "crumbs": [
+      "Breve introducción a Vim y Neovim",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fundamentos</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html",
+    "href": "02-quarto/quarto.html",
+    "title": "3  Quarto y su entorno",
+    "section": "",
+    "text": "3.1 Ajustes previos\nUna sugerencia es que se habilite el ajuste de línea en Neovim, ya que esto resulta ser más cómodo cuando se están redactando textos largos y no solamente código. Esto se realiza en las configuraciones de LazyVim. El directorio de las mismas se encuentra en ~/.config/nvim/lua/config/, mientras que el archivo que interesa es ‘options.lua’. Si no existe, debe crearse con la siguiente línea:",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#ajustes-previos",
+    "href": "02-quarto/quarto.html#ajustes-previos",
+    "title": "3  Quarto y su entorno",
+    "section": "",
+    "text": "vim.opt.wrap = true",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#paquetes-del-sistema",
+    "href": "02-quarto/quarto.html#paquetes-del-sistema",
+    "title": "3  Quarto y su entorno",
+    "section": "3.2 Paquetes del sistema",
+    "text": "3.2 Paquetes del sistema\nsudo pacman -S --needed r python python-pip imagemagick\nInstalar R y Python desde los repositorios oficiales, y npm solo si más adelante se quiere usar pyright (con pylsp o basedpyright no es necesario).",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#configuración-base-de-lazyvim",
+    "href": "02-quarto/quarto.html#configuración-base-de-lazyvim",
+    "title": "3  Quarto y su entorno",
+    "section": "3.3 Configuración base de LazyVim",
+    "text": "3.3 Configuración base de LazyVim\n\n3.3.1 Entorno virtual dedicado para plugins de Neovim\npython -m venv ~/.virtualenvs/neovim\n~/.virtualenvs/neovim/bin/pip install pynvim jupyter_client ipykernel\nEn ~/.config/nvim/lua/config/options.lua:\nvim.g.python3_host_prog = vim.fn.expand(\"~/.virtualenvs/neovim/bin/python3\")\n-- Ruta a jupyter (opcional)\n-- vim.env.JUPYTER_PATH = vim.fn.expand(\"~/.local/share/jupyter\")\nNo se debe cerrar la terminal en la que se está trabajando. Si es necesario, abrir otra para continuar.\n\n\n3.3.2 Directorio de runtime de Jupyter\nmkdir -p ~/.local/share/jupyter/runtime\nSin este directorio, Molten falla al inicializar kernels con “No such file or directory”.",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#kernels-de-jupyter",
+    "href": "02-quarto/quarto.html#kernels-de-jupyter",
+    "title": "3  Quarto y su entorno",
+    "section": "3.4 Kernels de Jupyter",
+    "text": "3.4 Kernels de Jupyter\n\n3.4.1 Kernel de Python\nsource ~/.virtualenvs/neovim/bin/activate\npython -m ipykernel install --user --name python3 --display-name \"Python 3\"\n\n\n3.4.2 Kernel de R\nPrimero se debe instalar jupyter en el sistema, de manera independiente al que se instala para Python. Puede optarse por hacerlo con jupyter-client o con jupyterlab. El primero instala solo el cliente, mientras el segundo lo hace con todo el entorno jupyter:\nsudo pacman -S jupyterlab\nDespués la instalación propiamente dicha se realiza dentro de R.\ninstall.packages(\"IRkernel\")\nIRkernel::installspec()\nVerificar con jupyter kernelspec list que aparezcan ir y python3.",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#servidores-lsp",
+    "href": "02-quarto/quarto.html#servidores-lsp",
+    "title": "3  Quarto y su entorno",
+    "section": "3.5 Servidores LSP",
+    "text": "3.5 Servidores LSP\n\n3.5.1 R: languageserver del sistema (sin Mason)\nInstalar en R:\ninstall.packages(\"languageserver\")\nY en el archivo ~/.config/nvim/lua/plugins/lsp.lua (crear si no existe):\nreturn {\n  {\n    \"neovim/nvim-lspconfig\",\n    opts = {\n      servers = {\n        r_language_server = {\n          mason = false,\n          cmd = { \"R\", \"--no-echo\", \"-e\", \"languageserver::run()\" },\n        },\n        marksman = {\n          filetypes = { \"markdown\", \"quarto\" },\n        },\n        pyright = {\n          mason = false,\n          autostart = false,\n        },\n      },\n    },\n  },\n}\nNotas clave:\n\nmason = false evita que Mason intente reinstalar languageserver en un entorno aislado (que falla por configuración de CRAN).\npyright con mason = false y autostart = false evita el intento de instalación que requiere npm.\nmarksman incluye el tipo de archivo ‘quarto’ para que aplique el mismo resaltado de ‘markdown’.\n\n\n\n3.5.2 Python: elegir servidor LSP\nEn ~/.config/nvim/lua/config/options.lua:\nvim.g.lazyvim_python_lsp = \"pylsp\"\nPara instalar pylsp hay dos maneras: una mediante Mason (dentro de LazyVim) y mediante bash, pero dentro de la carpeta del entorno virtual. Si se elige la primera, hay que entrar a Neovim, presionar Espacio-c-mEspacio-c-m y aparecerá Mason. Se busca el elemento deseado con Ctrl-fCtrl-f y se escribe ‘python’. Se selecciona python-lsp-server y se presiona ii para instalarlo.\nLa segunda manera implica ejecutar lo siguiente en el entorno virtual ya creado.\npip install \"python-lsp-server[all]\"\nAlternativa sin npm:\nvim.g.lazyvim_python_lsp = \"basedpyright\" + pip install basedpyright.",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#plugin-quarto-molten",
+    "href": "02-quarto/quarto.html#plugin-quarto-molten",
+    "title": "3  Quarto y su entorno",
+    "section": "3.6 Plugin Quarto + Molten",
+    "text": "3.6 Plugin Quarto + Molten\nEn un archivo nuevo, llamado ~/.config/nvim/lua/plugins/quarto.lua, se escriben las siguientes líneas:\nreturn {\n  {\n    \"quarto-dev/quarto-nvim\",\n    ft = \"quarto\",\n    dependencies = {\n      \"jmbuhr/otter.nvim\",\n      \"benlubas/molten-nvim\",\n    },\n    opts = {\n      lspFeatures = {\n        languages = { \"r\", \"python\", \"julia\" },\n      },\n      codeRunner = {\n        enabled = true,\n        default_method = \"molten\",\n      },\n    },\n  },\n  {\n    \"benlubas/molten-nvim\",\n    build = \":UpdateRemotePlugins\",\n    init = function()\n      vim.g.molten_image_provider = \"image.nvim\"\n      vim.g.molten_output_win_max_height = 20\n      vim.g.molten_virt_text_output = true\n    end,\n  },\n  {\n    \"3rd/image.nvim\",\n    build = false,\n    lazy = false,\n    opts = {\n      backend = \"kitty\",\n      processor = \"magick_cli\",\n      max_width = 100,\n      max_height = 20,\n      max_height_window_percentage = math.huge,\n      max_width_window_percentage = math.huge,\n      window_overlap_clear_enabled = true,\n      window_overlap_clear_ft_ignore = { \"cmp_menu\", \"cmp_docs\", \"\" },\n    },\n  },\n}\nPuntos críticos:\n\nbuild = \":UpdateRemotePlugins\" es obligatorio para registrar los comandos de Molten.\nSi los comandos de Molten no existen, ejecutar manualmente :UpdateRemotePlugins y reiniciar Neovim por completo.\notter.nvim habilita el autocompletado LSP dentro de los bloques de código.",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#atajos-de-teclado-para-ejecución",
+    "href": "02-quarto/quarto.html#atajos-de-teclado-para-ejecución",
+    "title": "3  Quarto y su entorno",
+    "section": "3.7 Atajos de teclado para ejecución",
+    "text": "3.7 Atajos de teclado para ejecución\nSe agregan atajos para iniciar el kernel que permitirá ejecutar el código incrustado en el documento Quarto. MoltenInit permite elegir el kernel, MoltenDeInit elimina el kernel cargado.\nLos demás atajos se explican por sí mismos: permiten ejecutar una o todas las celdas.\n\n3.7.1 Atajos globales\nExisten dos formas de agregar atajos a un plugin. La primera implica crear (o editar si ya existe) el archivo ~/.config/nvim/lua/config/keymaps.lua y agregar las líneas:\nlocal runner = require(\"quarto.runner\")\nvim.keymap.set(\"n\", \"&lt;localleader&gt;rc\", runner.run_cell, { desc = \"Ejecutar celda actual\", silent = true })\nvim.keymap.set(\"n\", \"&lt;localleader&gt;ra\", runner.run_above, { desc = \"Ejecutar celdas superiores\", silent = true })\nvim.keymap.set(\"n\", \"&lt;localleader&gt;rA\", runner.run_all, { desc = \"Ejecutar todas las celdas\", silent = true })\nvim.keymap.set(\"n\", \"&lt;localleader&gt;rl\", runner.run_line, { desc = \"Ejecutar línea actual\", silent = true })\nvim.keymap.set(\"v\", \"&lt;localleader&gt;r\", runner.run_range, { desc = \"Ejecutar selección\", silent = true })\nEsto hará que los atajos permanezcan accesibles sin importar qué servidor de lenguaje esté activo.\n\n\n3.7.2 Solo para el plugin\nSi se realiza de esta forma, los atajos solo permanecen accesibles mientras se esté en un archivo ‘quarto’.\nreturn {\n  {\n    \"quarto-dev/quarto-nvim\",\n    ft = \"quarto\",\n    dependencies = {\n      \"jmbuhr/otter.nvim\",\n      \"benlubas/molten-nvim\",\n    },\n    opts = {\n      lspFeatures = {\n        languages = { \"r\", \"python\", \"julia\" },\n      },\n      codeRunner = {\n        enabled = true,\n        default_method = \"molten\",\n      },\n    },\n    keys = {\n      {\n        \"&lt;localleader&gt;rc\",\n        function()\n          require(\"quarto.runner\").run_cell()\n        end,\n        desc = \"Ejecutar celda actual\",\n        silent = true,\n      },\n      {\n        \"&lt;localleader&gt;ra\",\n        function()\n          require(\"quarto.runner\").run_above()\n        end,\n        desc = \"Ejecutar celdas superiores\",\n        silent = true,\n      },\n      {\n        \"&lt;localleader&gt;rA\",\n        function()\n          require(\"quarto.runner\").run_all()\n        end,\n        desc = \"Ejecutar todas las celdas\",\n        silent = true,\n      },\n      {\n        \"&lt;localleader&gt;rl\",\n        function()\n          require(\"quarto.runner\").run_line()\n        end,\n        desc = \"Ejecutar línea actual\",\n        silent = true,\n      },\n      { \"&lt;localleader&gt;qp\", \"&lt;cmd&gt;QuartoPreview&lt;cr&gt;\", desc = \"Vista previa de Quarto\", silent = true },\n      { \"&lt;localleader&gt;mi\", \":MoltenInit&lt;CR&gt;\", desc = \"Inicializar kernel\", silent = true },\n      { \"&lt;localleader&gt;rr\", \":MoltenReevaluateCell&lt;CR&gt;\", desc = \"Reevaluar celda\", silent = true },\n      { \"&lt;localleader&gt;rd\", \":MoltenDelete&lt;CR&gt;\", desc = \"Eliminar salida de celda\", silent = true },\n      { \"&lt;localleader&gt;oh\", \":MoltenHideOutput&lt;CR&gt;\", desc = \"Ocultar salida\", silent = true },\n    },\n  },\n  {\n    \"benlubas/molten-nvim\",\n    build = \":UpdateRemotePlugins\",\n    init = function()\n      vim.g.molten_image_provider = \"image.nvim\"\n      vim.g.molten_output_win_max_height = 20\n      vim.g.molten_virt_text_output = true\n    end,\n  },\n  {\n    \"3rd/image.nvim\",\n    build = false,\n    lazy = false,\n    opts = {\n      backend = \"kitty\",\n      processor = \"magick_cli\",\n      max_width = 100,\n      max_height = 20,\n      max_height_window_percentage = math.huge,\n      max_width_window_percentage = math.huge,\n      window_overlap_clear_enabled = true,\n      window_overlap_clear_ft_ignore = { \"cmp_menu\", \"cmp_docs\", \"\" },\n    },\n  },\n}",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#visualización-de-bloques-de-código",
+    "href": "02-quarto/quarto.html#visualización-de-bloques-de-código",
+    "title": "3  Quarto y su entorno",
+    "section": "3.8 Visualización de bloques de código",
+    "text": "3.8 Visualización de bloques de código\nEn ~/.config/nvim/lua/config/options.lua para evitar que los backticks se oculten:\nvim.opt.conceallevel = 0\nO por tipo de archivo:\nvim.api.nvim_create_autocmd(\"FileType\", {\n  pattern = { \"quarto\", \"markdown\" },\n  callback = function()\n    vim.opt_local.conceallevel = 0\n  end,\n})",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#flujo-de-trabajo-diario",
+    "href": "02-quarto/quarto.html#flujo-de-trabajo-diario",
+    "title": "3  Quarto y su entorno",
+    "section": "3.9 8. Flujo de trabajo diario",
+    "text": "3.9 8. Flujo de trabajo diario\n\nAbrir un archivo .qmd en Neovim.\nInicializar el kernel según el lenguaje del cuaderno:\n\n:MoltenInit ir (para R)\n:MoltenInit python3 (para Python)\nAmbos si el cuaderno mezcla lenguajes.\n\nColocar el cursor dentro de un bloque de código y ejecutar &lt;localleader&gt;rc.\nPara vista previa: :QuartoPreview (se actualiza al guardar).",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#verificación-de-la-instalación",
+    "href": "02-quarto/quarto.html#verificación-de-la-instalación",
+    "title": "3  Quarto y su entorno",
+    "section": "3.10 9. Verificación de la instalación",
+    "text": "3.10 9. Verificación de la instalación\n\n\n\n\n\n\n\nComando\nResultado esperado\n\n\n\n\n:checkhealth molten\nSin errores de Python provider\n\n\n:MoltenInfo\nComando reconocido (no “Not an editor command”)\n\n\n:lua print(vim.inspect(vim.fn.MoltenAvailableKernels()))\nLista con ir y python3\n\n\n:LspInfo (en .R)\nr_language_server conectado con comando R --no-echo -e languageserver::run()\n\n\n:LspInfo (en .py)\npylsp conectado\n\n\n:LspInfo (en .qmd)\nmarksman conectado con filetypes incluyendo quarto\n\n\njupyter kernelspec list\nir y python3 presentes",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#problemas-conocidos-y-soluciones",
+    "href": "02-quarto/quarto.html#problemas-conocidos-y-soluciones",
+    "title": "3  Quarto y su entorno",
+    "section": "3.11 10. Problemas conocidos y soluciones",
+    "text": "3.11 10. Problemas conocidos y soluciones\n\n\n\n\n\n\n\n\nSíntoma\nCausa\nSolución\n\n\n\n\nMason no instala languageserver\nEntorno aislado con CRAN inaccesible\nmason = false + usar R del sistema\n\n\nMason no instala pyright\nFalta npm\nUsar pylsp o basedpyright, o instalar npm\n\n\n:MoltenInit dice “no existe”\nKernel no registrado en Jupyter\njupyter kernelspec list + registrar con IRkernel::installspec() / ipykernel install\n\n\n“No such file or directory” al iniciar kernel\nFalta directorio runtime\nmkdir -p ~/.local/share/jupyter/runtime\n\n\n“orden desconocida” al ejecutar línea\nMolten no registró remote plugins\n:UpdateRemotePlugins + reiniciar Neovim\n\n\n“requires a Python provider”\npython3_host_prog no configurado\nCrear venv, instalar pynvim y jupyter_client, configurar python3_host_prog\n\n\nBackticks desaparecen en bloques de código\nConceal de treesitter\nconceallevel = 0\n\n\n[Molten] image.nvim not found\nimage.nvim no instalado o no cargado\nAgregar bloque 3rd/image.nvim con lazy = false\n\n\nGráfico solo ocupa espacio, no se renderiza\nKwi/Ghostty con protocolo de imágenes Kitty incompleto\nCambiar a Kitty; activar molten_virt_text_output = true\n\n\nAtajos de Quarto en keymaps.lua no funcionan\nrequire(\"quarto.runner\") se ejecuta antes de cargar el plugin\nColocar atajos en campo keys de quarto-nvim",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#atajos-de-teclado-adicionales",
+    "href": "02-quarto/quarto.html#atajos-de-teclado-adicionales",
+    "title": "3  Quarto y su entorno",
+    "section": "3.12 11. Atajos de teclado adicionales",
+    "text": "3.12 11. Atajos de teclado adicionales\nEstos comandos que se muestran deben ir en el archivo ~/.config/nvim/lua/config/keymaps.lua.\n\n3.12.1 Cambiar entre bloques de código\nvim.keymap.set(\"n\", \"[c\", \"[[c\", { desc = \"Bloque de código anterior\" })\nvim.keymap.set(\"n\", \"]c\", \"]]c\", { desc = \"Siguiente bloque de código\" })\n\n\n3.12.2 Insertar bloques de código\nvim.keymap.set(\"n\", \"&lt;A-i&gt;\", \"o```{r}\\n \\n```&lt;Esc&gt;kA\", { desc = \"Insertar bloque R\" })\nvim.keymap.set(\"n\", \"&lt;A-I&gt;\", \"o```{python}\\n```&lt;Esc&gt;kA\", { desc = \"Insertar bloque Python\" })\n\n\n3.12.3 Insertar operador de asignación y pipe R\nvim.keymap.set(\"i\", \"&lt;A--&gt;\", \"&lt;-\", { desc = \"Insertar operador de asignación R\" })\nvim.keymap.set(\"i\", \"&lt;A-+&gt;\", \"|&gt;\", { desc = \"Insertar pipe nativo de R\" })",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "02-quarto/quarto.html#resumen-de-atajos-de-teclado",
+    "href": "02-quarto/quarto.html#resumen-de-atajos-de-teclado",
+    "title": "3  Quarto y su entorno",
+    "section": "3.13 12. Resumen de atajos de teclado",
+    "text": "3.13 12. Resumen de atajos de teclado\n\n\n\nModo\nAtajo\nAcción\n\n\n\n\n:\nMoltenInit\nSeleccionar e iniciar kernel\n\n\n:\nMoltenDeInit\nCerrar todos los kernels\n\n\n:\nQuartoPreview\nGenerar la vista previa\n\n\nN\n\\rc\nEjecutar celda actual\n\n\nN\n\\ra\nEjecutar celdas superiores\n\n\nN\n\\rA\nEjecutar todas las celdas\n\n\nN\n\\rl\nEjecutar línea actual\n\n\nN\n[c\nIr al bloque de código anterior\n\n\nN\n]c\nIr al siguiente bloque de código\n\n\nI\nAlt+i\nInsertar bloque R\n\n\nI\nAlt+I\nInsertar bloque Python\n\n\nI\nAlt+-\nInsertar operador de asignación R &lt;-\n\n\nI\nAlt++\nInsertar pipe R",
+    "crumbs": [
+      "Quarto",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Quarto y su entorno</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html",
+    "href": "03-latex/latex.html",
+    "title": "4  El entorno de LaTex",
+    "section": "",
+    "text": "4.1 1. Instalar dependencias\nUna distribución LaTex es necesaria. Se recomienda texlive.",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#instalar-dependencias",
+    "href": "03-latex/latex.html#instalar-dependencias",
+    "title": "4  El entorno de LaTex",
+    "section": "",
+    "text": "sudo pacman -S --needed texlive-binextra texlive-basic texlive-latex texlive-latexextra texlive-bibtexextra okular",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#habilitar-extratex-en-lazyvim",
+    "href": "03-latex/latex.html#habilitar-extratex-en-lazyvim",
+    "title": "4  El entorno de LaTex",
+    "section": "4.2 Habilitar ExtraTex en LazyVim",
+    "text": "4.2 Habilitar ExtraTex en LazyVim\nLazyVim cuenta con un Extra oficial para Tex, el cual configura automáticamente VimTex. Sin embargo, aún deben realizarse otras configuraciones.\nSe debe ejecutar :LazyExtras, buscar lang.tex y habilitarlo. Después reiniciar Neovim.",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#configurar-vimtex",
+    "href": "03-latex/latex.html#configurar-vimtex",
+    "title": "4  El entorno de LaTex",
+    "section": "4.3 3. Configurar VimTex",
+    "text": "4.3 3. Configurar VimTex\nDebe crearse ‘latex.lua’ en ‘~/.config/nvim/lua/plugins/’. Su contenido, considerando que el visor PDF será Okular, debe ser el siguiente:\nreturn {\n  {\n    \"lervag/vimtex\",\n    lazy = false,\n    init = function()\n      vim.g.vimtex_view_general_viewer = \"okular\"\n      vim.g.vimtex_view_general_options = \"--unique file:@pdf#src:@line@tex\"\n      vim.g.vimtex_view_forward_search_on_start = 1\n      vim.g.vimtex_compiler_method = \"latexmk\"\n      vim.g.vimtex_compiler_latexmk = {\n        build_dir = \"build\",\n        options = {\n          \"-pdf\",\n          \"-interaction=nonstopmode\",\n          \"-synctex=1\",\n          \"-file-line-error\",\n          \"-shell-escape\",\n        },\n      }\n      vim.g.vimtex_quickfix_mode = 0\n      vim.g.tex_flavor = \"latex\"\n      vim.g.tex_conceal = \"abdmg\"\n    end,\n    keys = {\n      { \"&lt;localleader&gt;lc\", \"&lt;cmd&gt;VimtexCompile&lt;cr&gt;\", desc = \"LaTeX: Compilar\" },\n      { \"&lt;localleader&gt;lv\", \"&lt;cmd&gt;VimtexView&lt;cr&gt;\", desc = \"LaTeX: Ver PDF\" },\n      { \"&lt;localleader&gt;lk\", \"&lt;cmd&gt;VimtexClean&lt;cr&gt;\", desc = \"LaTeX: Limpiar build\" },\n    },\n  },\n}",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#configurar-texlab-lsp",
+    "href": "03-latex/latex.html#configurar-texlab-lsp",
+    "title": "4  El entorno de LaTex",
+    "section": "4.4 4. Configurar texlab LSP",
+    "text": "4.4 4. Configurar texlab LSP\nEsta configuración permite que texlab inicie Okular para búsqueda directa al guardar.\n{\n  \"neovim/nvim-lspconfig\",\n  opts = {\n    servers = {\n      texlab = {\n        settings = {\n          texlab = {\n            build = {\n              executable = \"latexmk\",\n              args = {\n                \"-pdf\",\n                \"-interaction=nonstopmode\",\n                \"-synctex=1\",\n                \"-outdir=build\",\n                \"%f\",\n              },\n              onSave = true,\n              forwardSearchAfter = true,\n            },\n            forwardSearch = {\n              executable = \"okular\",\n              args = { \"--unique\", \"file:%p#src:%l%f\" },\n            },\n            chktex = { onOpenAndSave = true, onEdit = false },\n          },\n        },\n      },\n    },\n  },\n}",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#configurar-okular",
+    "href": "03-latex/latex.html#configurar-okular",
+    "title": "4  El entorno de LaTex",
+    "section": "4.5 5. Configurar Okular",
+    "text": "4.5 5. Configurar Okular\nLa búsqueda inversa que se realiza en el PDF para dirigirse al código fuente requiere editar las preferencias del editor en la configuración de Okular, yendo para tal fin hacia la categoría Editor y cambiarlo a Editor de texto personalizado con la orden:\nnvim --headless -c \"VimtexInverseSearch %l '%f'\"",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#atajos-de-teclado",
+    "href": "03-latex/latex.html#atajos-de-teclado",
+    "title": "4  El entorno de LaTex",
+    "section": "4.6 6. Atajos de teclado",
+    "text": "4.6 6. Atajos de teclado\n\n\n\n\n\n\n\nAtajo\nAcción\n\n\n\n\n\\lc\nCompilación única\n\n\n\\lv\nVer PDF\n\n\n\\lk\nLimpiar archivos de compilación\n\n\nMayús-ClicMayús-Clic\nBúsqueda inversa al código fuente",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  },
+  {
+    "objectID": "03-latex/latex.html#verificar-configuración",
+    "href": "03-latex/latex.html#verificar-configuración",
+    "title": "4  El entorno de LaTex",
+    "section": "4.7 7. Verificar configuración",
+    "text": "4.7 7. Verificar configuración\nCrear el archivo ‘prueba.tex’, agregar el siguiente contenido:\n\\documentclass{article}\n\\begin{document}\n  ¡Hola, mundo!\n\\end{document}\nEjecutar la compilación única y comprobar que se abre el documento en Okular. También ejecutar :VimTexInfo y verificar que la salida incluya:\n\ncompiler: latexmk\nviewer: Okular\ncmd_forward_search contiene --synctex-forward\ncmd_start contiene VimTexInverseSearch\n\nUn último punto es verificar que la búsqueda inversa funcione. Al momento de presionar Mayús-ClicMayús-Clic sobre el único texto (con Okular en modo Explorar), el cursor en Neovim debe colocarse justo sobre la línea donde se escribió dicho texto.",
+    "crumbs": [
+      "LaTex",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>El entorno de LaTex</span>"
+    ]
+  }
+]
