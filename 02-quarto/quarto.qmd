@@ -89,14 +89,36 @@ return {
       servers = {
         r_language_server = {
           mason = false,
+          filetypes = { "r", "rmd" },
           cmd = { "R", "--no-echo", "-e", "languageserver::run()" },
         },
         marksman = {
           filetypes = { "markdown", "quarto" },
+          root_markers = { ".marksman.toml", "_quarto.yml", ".git" },
+          silent = true,
         },
-        pyright = {
-          mason = false,
-          autostart = false,
+        texlab = {
+          settings = {
+            texlab = {
+              build = {
+                executable = "latexmk",
+                args = {
+                  "-pdf",
+                  "-interaction=nonstopmode",
+                  "-synctex=1",
+                  "-outdir=build",
+                  "%f",
+                },
+                onSave = true,
+                forwardSearchAfter = true,
+              },
+              forwardSearch = {
+                executable = "okular",
+                args = { "--unique", "file:%p#src:%l%f" },
+              },
+              chtex = { onOpenAndSave = true, onEdit = false },
+            },
+          },
         },
       },
     },

@@ -130,5 +130,7 @@ Ejecutar la compilación única y comprobar que se abre el documento en Okular. 
 
 Un último punto es verificar que la búsqueda inversa funcione. Al momento de presionar {{<kbd Mayús-Clic>}} sobre el único texto (con Okular en modo *Explorar*), el cursor en Neovim debe colocarse justo sobre la línea donde se escribió dicho texto.
 
+Posteriormente se aborda una mayor personalización de los documentos. También se considera la edición de presentaciones y pósters de divulgación científica.
+
 
 
